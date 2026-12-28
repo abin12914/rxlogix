@@ -84,11 +84,14 @@ def build_ja_pages(en_pages):
             </div>
           </div>
         </div></section>
-        <section class="equation-bar"><div class="container"><div class="equation-grid">
-          <a class="eq-link" href="/ja/platform/#core-products"><span class="eq-num">3</span><span><span class="eq-label">{esc(h["eq_3"])}</span></span></a>
-          <a class="eq-link" href="/ja/platform/"><span class="eq-num">14</span><span><span class="eq-label">{esc(h["eq_14"])}</span></span></a>
-          <a class="eq-link" href="/ja/solutions/"><span class="eq-num">8</span><span><span class="eq-label">{esc(h["eq_8"])}</span></span></a>
-          <a class="eq-link" href="/ja/pvone-ai/"><span class="eq-num">1</span><span><span class="eq-label">{esc(h["eq_1"])}</span></span></a>
+        <section class="equation-bar" aria-label="RxLogix プラットフォーム構成"><div class="container"><div class="equation-grid">
+          <a class="eq-link eq-shape--capsule" href="/ja/platform/#core-products"><span class="eq-num">3</span><span><span class="eq-label">{esc(h["eq_3"])}</span></span></a>
+          <span class="eq-times" aria-hidden="true">×</span>
+          <a class="eq-link eq-shape--capsule" href="/ja/platform/"><span class="eq-num">14</span><span><span class="eq-label">{esc(h["eq_14"])}</span></span></a>
+          <span class="eq-times" aria-hidden="true">×</span>
+          <a class="eq-link eq-shape--capsule" href="/ja/solutions/"><span class="eq-num">8</span><span><span class="eq-label">{esc(h["eq_8"])}</span></span></a>
+          <span class="eq-times" aria-hidden="true">×</span>
+          <a class="eq-link eq-shape--capsule" href="/ja/pvone-ai/"><span class="eq-num">1</span><span><span class="eq-label">{esc(h["eq_1"])}</span></span></a>
         </div></div></section>
         <section class="section" id="core-products"><div class="container"><div class="section-head"><div class="section-head__copy"><h2>{esc(h["core_title"])}</h2><p class="section-head__intro">{esc(h["core_intro"])}</p></div></div><div class="grid-3">{core_cards}</div></div></section>
         <section class="section section--surface"><div class="container"><div class="section-head"><div class="section-head__copy"><h2>{esc(h["domains_title"])}</h2><p class="section-head__intro">{esc(h["domains_intro"])}</p></div></div><div class="grid-4">{dom_tiles}</div></div></section>
