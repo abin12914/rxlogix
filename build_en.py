@@ -178,17 +178,35 @@ def build_en_pages():
   </div>
 </section>
 
-<section class="section section--surface">
-  <div class="container">
+<section class="section section--surface domains-section" id="domains-orbit-section">
+  <div class="lab-orbit-bg" aria-hidden="true">
+    <div class="lab-orbit-ring lab-orbit-ring--outer">
+      <span class="lab-orbit-item" style="top:0;left:50%"><span class="lab-icon-spin"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6.5L5.5 18a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 9.5V3M7.5 15h9"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:25%;left:93.3%"><span class="lab-icon-spin"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="8" rx="4" transform="rotate(-35 12 12)"/><line x1="9.5" y1="8.5" x2="14.5" y2="15.5"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:75%;left:93.3%"><span class="lab-icon-spin"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18h8M3 22h18M14 22a7 7 0 1 0 0-14h-1M9 14h2M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2z"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:100%;left:50%"><span class="lab-icon-spin"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 3 20 7.5 20 16.5 12 21 4 16.5 4 7.5"/><circle cx="12" cy="12" r="2.5"/><line x1="12" y1="3" x2="12" y2="9.5"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:75%;left:6.7%"><span class="lab-icon-spin"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v14a2 2 0 1 0 4 0V3M10 11h4"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:25%;left:6.7%"><span class="lab-icon-spin"><svg viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><line x1="6.7" y1="7.2" x2="9.8" y2="10.2"/><line x1="17.3" y1="7.2" x2="14.2" y2="10.2"/><line x1="17.3" y1="16.8" x2="14.2" y2="13.8"/></svg></span></span>
+    </div>
+    <div class="lab-orbit-ring lab-orbit-ring--inner">
+      <span class="lab-orbit-item" style="top:14.6%;left:85.4%"><span class="lab-icon-spin--rev"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2.5-6 3 12 2.5-6H20"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:85.4%;left:14.6%"><span class="lab-icon-spin--rev"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/></svg></span></span>
+      <span class="lab-orbit-item" style="top:14.6%;left:14.6%"><span class="lab-icon-spin--rev"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="10" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="10" y1="14" x2="14" y2="14"/></svg></span></span>
+    </div>
+  </div>
+  <div class="container domains-section__content">
     <div class="section-head">
       <div class="section-head__copy">
         <span class="eyebrow">Solutions by domain</span>
         <h2>Eight safety and medical domains</h2>
         <p class="section-head__intro">Every domain connects your real-world challenge straight to a recommended starting product.</p>
       </div>
-      <a class="link-arrow" href="/solutions/">View all 8 domains {ICONS["arrow-right"]}</a>
+      <div class="flex-wrap">
+        <button type="button" class="btn btn--outline btn--sm orbit-toggle-btn" data-toggle-orbit="domains-orbit-section" aria-pressed="false" aria-label="Pause decorative background motion">Pause bg</button>
+        <a class="link-arrow" href="/solutions/">View all 8 domains {ICONS["arrow-right"]}</a>
+      </div>
     </div>
-    <div class="grid-4">{domain_tiles}</div>
+    <div class="grid-4 domain-grid--linked">{domain_tiles}</div>
   </div>
 </section>
 

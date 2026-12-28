@@ -225,6 +225,17 @@
   }
 
   document.addEventListener("click", (e) => {
+    const orbitBtn = e.target.closest("[data-toggle-orbit]");
+    if (orbitBtn) {
+      const target = document.getElementById(orbitBtn.getAttribute("data-toggle-orbit"));
+      if (target) {
+        const paused = target.classList.toggle("is-orbit-paused");
+        orbitBtn.setAttribute("aria-pressed", String(paused));
+        const isJa = document.documentElement.lang === "ja";
+        orbitBtn.textContent = isJa ? (paused ? "背景再生" : "背景停止") : (paused ? "Play bg" : "Pause bg");
+      }
+      return;
+    }
     if (e.target.closest("[data-cookie-accept]")) setConsent(true);
     if (e.target.closest("[data-cookie-reject]")) setConsent(false);
     if (e.target.closest("[data-cookie-withdraw]")) {

@@ -1075,8 +1075,97 @@ html[lang="en"] .hero__inner h1 .hero-accent {
   color: var(--orange-ink);
 }
 
-/* Domain Icon Tiles (HOM-05) */
+/* Subtle Orbiting Lab Equipment Backdrop behind Domains Grid (NAV-06, DEL-05, DEL-06) */
+.domains-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.domains-section__content {
+  position: relative;
+  z-index: 2;
+}
+
+.lab-orbit-bg {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.lab-orbit-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1.25px dashed rgba(242, 101, 34, 0.16);
+}
+
+.lab-orbit-ring--outer {
+  width: min(860px, 145vw);
+  height: min(860px, 145vw);
+  color: rgba(23, 46, 72, 0.13);
+  animation: lab-orbit-cw 64s linear infinite;
+}
+
+.lab-orbit-ring--inner {
+  width: min(560px, 95vw);
+  height: min(560px, 95vw);
+  border-color: rgba(23, 46, 72, 0.1);
+  color: rgba(242, 101, 34, 0.18);
+  animation: lab-orbit-ccw 46s linear infinite;
+}
+
+.lab-orbit-item {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+}
+
+.lab-icon-spin {
+  display: grid;
+  place-items: center;
+  animation: lab-orbit-ccw 64s linear infinite;
+}
+
+.lab-icon-spin--rev {
+  display: grid;
+  place-items: center;
+  animation: lab-orbit-cw 46s linear infinite;
+}
+
+.domains-section.is-orbit-paused .lab-orbit-ring,
+.domains-section.is-orbit-paused .lab-icon-spin,
+.domains-section.is-orbit-paused .lab-icon-spin--rev {
+  animation-play-state: paused;
+}
+
+@keyframes lab-orbit-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes lab-orbit-ccw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+.orbit-toggle-btn {
+  font-size: 0.78rem;
+  min-height: 34px;
+  padding: 5px 12px;
+  opacity: 0.85;
+}
+
+/* Domain Icon Tiles — Connected Compact Grid (HOM-05) */
+.domain-grid--linked {
+  gap: 28px;
+}
+
 .domain-tile {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 14px;
@@ -1086,15 +1175,74 @@ html[lang="en"] .hero__inner h1 .hero-accent {
   border-radius: var(--radius);
   text-decoration: none;
   color: var(--navy);
-  min-height: 76px;
-  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.15s ease;
+  min-height: 82px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
 }
 
 .domain-tile:hover {
   border-color: var(--orange);
-  box-shadow: var(--shadow-sm);
-  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
   color: var(--orange-ink);
+}
+
+/* Thin orange center-to-center connector lines across grid gaps */
+.domain-grid--linked .domain-tile::before,
+.domain-grid--linked .domain-tile::after {
+  content: "";
+  position: absolute;
+  background: var(--orange);
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+/* Desktop 4x2: horizontal connectors between cols 1-2-3-4 */
+@media (min-width: 961px) {
+  .domain-grid--linked .domain-tile:not(:nth-child(4n))::before {
+    top: 50%;
+    left: calc(100% + 1px);
+    width: 28px;
+    height: 1.5px;
+    transform: translateY(-50%);
+  }
+
+  /* Vertical connectors from row 1 to row 2 */
+  .domain-grid--linked .domain-tile:nth-child(-n+4)::after {
+    left: 50%;
+    top: calc(100% + 1px);
+    width: 1.5px;
+    height: 28px;
+    transform: translateX(-50%);
+  }
+}
+
+/* Tablet 2x4 */
+@media (min-width: 641px) and (max-width: 960px) {
+  .domain-grid--linked .domain-tile:nth-child(odd)::before {
+    top: 50%;
+    left: calc(100% + 1px);
+    width: 28px;
+    height: 1.5px;
+    transform: translateY(-50%);
+  }
+
+  .domain-grid--linked .domain-tile:nth-child(-n+6)::after {
+    left: 50%;
+    top: calc(100% + 1px);
+    width: 1.5px;
+    height: 28px;
+    transform: translateX(-50%);
+  }
+}
+
+/* Mobile 1x8 */
+@media (max-width: 640px) {
+  .domain-grid--linked .domain-tile:not(:last-child)::after {
+    left: 50%;
+    top: calc(100% + 1px);
+    width: 1.5px;
+    height: 28px;
+    transform: translateX(-50%);
+  }
 }
 
 .icon-badge {
@@ -1865,6 +2013,12 @@ dialog.modal::backdrop {
   .product-card:hover,
   .product-card:hover .product-card__img-wrap img {
     transform: none !important;
+  }
+
+  .lab-orbit-ring,
+  .lab-icon-spin,
+  .lab-icon-spin--rev {
+    animation: none !important;
   }
 }
 
