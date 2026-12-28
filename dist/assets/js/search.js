@@ -10,7 +10,8 @@
   if (!form || !input || !resultsEl) return;
 
   const isJa = document.documentElement.lang === "ja";
-  const indexUrl = isJa ? "/assets/search-index-ja.json" : "/assets/search-index.json";
+  const basePath = (document.documentElement.dataset.basePath || "").replace(/\/$/, "");
+  const indexUrl = basePath + (isJa ? "/assets/search-index-ja.json" : "/assets/search-index.json");
 
   const SYNONYMS = {
     pvr: "pv reports",
@@ -128,10 +129,10 @@
       resultsEl.innerHTML = `<div class="card">
         <h3>${isJa ? "お探しの情報が見つかりませんか？" : "Explore main categories or contact our team"}</h3>
         <div class="flex-wrap mt-2">
-          <a class="btn btn--outline btn--sm" href="${isJa ? "/ja/platform/" : "/platform/"}">${isJa ? "14モジュール" : "Platform (14 Modules)"}</a>
-          <a class="btn btn--outline btn--sm" href="${isJa ? "/ja/solutions/" : "/solutions/"}">${isJa ? "8ドメイン" : "Solutions (8 Domains)"}</a>
-          <a class="btn btn--outline btn--sm" href="${isJa ? "/ja/interact/" : "/interact/"}">${isJa ? "インタラクト" : "Interact Hub"}</a>
-          <a class="btn btn--primary btn--sm" href="${isJa ? "/ja/contact/" : "/contact/"}">${isJa ? "お問い合わせ" : "Contact Us"}</a>
+          <a class="btn btn--outline btn--sm" href="${basePath}${isJa ? "/ja/platform/" : "/platform/"}">${isJa ? "14モジュール" : "Platform (14 Modules)"}</a>
+          <a class="btn btn--outline btn--sm" href="${basePath}${isJa ? "/ja/solutions/" : "/solutions/"}">${isJa ? "8ドメイン" : "Solutions (8 Domains)"}</a>
+          <a class="btn btn--outline btn--sm" href="${basePath}${isJa ? "/ja/interact/" : "/interact/"}">${isJa ? "インタラクト" : "Interact Hub"}</a>
+          <a class="btn btn--primary btn--sm" href="${basePath}${isJa ? "/ja/contact/" : "/contact/"}">${isJa ? "お問い合わせ" : "Contact Us"}</a>
         </div>
       </div>`;
       return;

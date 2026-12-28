@@ -135,7 +135,8 @@
       if (window.rxlTrack) window.rxlTrack("demo_submit", { product, domain, locale: document.documentElement.lang });
 
       // Redirect to clean confirmation URL with ZERO personal data (DEM-04)
-      const dest = isJa ? "/ja/confirmation/?ref=" + encodeURIComponent(refId) : "/confirmation/?ref=" + encodeURIComponent(refId);
+      const basePath = (document.documentElement.dataset.basePath || "").replace(/\/$/, "");
+      const dest = basePath + (isJa ? "/ja/confirmation/?ref=" + encodeURIComponent(refId) : "/confirmation/?ref=" + encodeURIComponent(refId));
       window.location.href = dest;
     });
   }

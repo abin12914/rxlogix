@@ -23,6 +23,51 @@ from build_en import build_en_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
+DEFAULT_SITE_URL = "https://rxlogix.com"
+BASE_PATH = os.environ.get("BASE_PATH", "").strip().rstrip("/")
+if BASE_PATH and not BASE_PATH.startswith("/"):
+    BASE_PATH = "/" + BASE_PATH
+SITE_URL = os.environ.get("SITE_URL", DEFAULT_SITE_URL).strip().rstrip("/")
+
+
+def apply_base_path(dist_dir, base_path, site_url):
+    """Rewrite root-relative paths and canonical URLs for subpath hosting (e.g. GitHub Pages)."""
+    if not base_path and site_url == DEFAULT_SITE_URL:
+        return
+    base_name = re.escape(base_path.lstrip("/"))
+    attr_re = re.compile(rf'\b(href|src)=(["\'])/(?!/|{base_name}(?:/|["\'\?#]))') if base_path else None
+    for root, _, files in os.walk(dist_dir):
+        for fn in files:
+            if not fn.endswith(".html"):
+                continue
+            p = os.path.join(root, fn)
+            with open(p, "r", encoding="utf-8") as f:
+                txt = f.read()
+            new_txt = txt
+            if base_path:
+                if "data-base-path=" not in new_txt:
+                    new_txt = re.sub(r"<html\b", f'<html data-base-path="{esc(base_path)}"', new_txt, count=1)
+                new_txt = attr_re.sub(rf"\1=\2{base_path}/", new_txt)
+            if site_url != DEFAULT_SITE_URL:
+                new_txt = new_txt.replace(DEFAULT_SITE_URL, site_url)
+            if new_txt != txt:
+                with open(p, "w", encoding="utf-8") as f:
+                    f.write(new_txt)
+
+    if base_path:
+        for rel in ("assets/search-index.json", "assets/search-index-ja.json", "assets/claims-register.json"):
+            p = os.path.join(dist_dir, rel)
+            if not os.path.exists(p):
+                continue
+            with open(p, "r", encoding="utf-8") as f:
+                items = json.load(f)
+            for item in items:
+                for key in ("url", "evidence_url"):
+                    val = item.get(key)
+                    if isinstance(val, str) and val.startswith("/") and not val.startswith("//") and not val.startswith(base_path + "/"):
+                        item[key] = base_path + val
+            with open(p, "w", encoding="utf-8") as f:
+                json.dump(items, f, ensure_ascii=False, indent=2)
 
 
 def write_route(route, html_content):
@@ -303,12 +348,14 @@ def main():
     urls = sorted([r for r in all_pages.keys() if "404" not in r and "/confirmation/" not in r])
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u in urls:
-        sitemap += f"  <url><loc>https://rxlogix.com{u}</loc><lastmod>2026-12-24</lastmod></url>\n"
+        sitemap += f"  <url><loc>{SITE_URL}{u}</loc><lastmod>2026-12-24</lastmod></url>\n"
     sitemap += "</urlset>\n"
     with open(os.path.join(DIST, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap)
     with open(os.path.join(DIST, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write("User-agent: *\nAllow: /\nDisallow: /confirmation/\nDisallow: /ja/confirmation/\nSitemap: https://rxlogix.com/sitemap.xml\n")
+        f.write(f"User-agent: *\nAllow: /\nDisallow: {BASE_PATH}/confirmation/\nDisallow: {BASE_PATH}/ja/confirmation/\nSitemap: {SITE_URL}/sitemap.xml\n")
+
+    apply_base_path(DIST, BASE_PATH, SITE_URL)
 
     # Automated QA verification (counts, NAV-07 <=30-word intros, no expired claims!)
     print(f"Built {len(en_pages)} EN pages + {len(ja_pages)} JA pages = {len(all_pages)} total HTML pages into dist/")
