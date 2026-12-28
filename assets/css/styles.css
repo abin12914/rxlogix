@@ -702,6 +702,28 @@ p {
   max-width: 580px;
 }
 
+html[lang="en"] .hero__inner h1 {
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: clamp(1.85rem, 3.55vw, 2.95rem);
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+  color: var(--navy); /* 13.5:1 contrast on white */
+}
+
+html[lang="en"] .hero__inner h1 .hero-line {
+  display: block;
+}
+
+html[lang="en"] .hero__inner h1 .hero-line + .hero-line {
+  margin-top: 4px;
+}
+
+html[lang="en"] .hero__inner h1 .hero-accent {
+  display: inline;
+  color: var(--orange-ink); /* 5.18:1 AA contrast on white */
+}
+
 .hero__subtitle {
   margin-top: 16px;
   font-size: clamp(1.01rem, 1.32vw, 1.13rem);

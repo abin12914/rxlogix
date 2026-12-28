@@ -118,7 +118,7 @@ def build_en_pages():
   <div class="container hero__split">
     <div class="hero__inner">
       <span class="eyebrow">RxLogix Unified Safety Platform</span>
-      <h1>You discover medicines. We power drug safety.</h1>
+      <h1><span class="hero-line">You discover <span class="hero-accent">medicines.</span></span> <span class="hero-line">We power <span class="hero-accent">drug safety.</span></span></h1>
       <p class="hero__subtitle">One AI-powered pharmacovigilance platform unifying case management, regulatory reporting, and signal detection—built for speed and global inspection readiness.</p>
       <div class="hero__trust-strip">
         <span class="hero__trust-pill">{ICONS["shield"]} U.S. FDA &amp; EMA Deployed</span>
