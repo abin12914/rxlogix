@@ -253,13 +253,48 @@ def build_en_pages():
       </div>
       <a class="link-arrow" href="/trust/">Open Trust Center {ICONS["arrow-right"]}</a>
     </div>
-    <div class="trust-logos">
-      <a class="trust-pill" href="/regulatory-adoption/#fda">{ICONS["shield"]} U.S. FDA Reference</a>
-      <a class="trust-pill" href="/regulatory-adoption/#ema">{ICONS["shield"]} EMA (31 Authorities)</a>
-      <a class="trust-pill" href="/trust/">SOC 2 Type II</a>
-      <a class="trust-pill" href="/trust/">ISO/IEC 27001</a>
-      <a class="trust-pill" href="/trust/">EU–US DPF</a>
-      <a class="trust-pill" href="/trust/">GxP &amp; 21 CFR Part 11 Ready</a>
+    <div class="reg-highlight-grid">
+      <a class="reg-card" href="/regulatory-adoption/#fda">
+        <span class="reg-card__icon">{ICONS["shield"]}</span>
+        <div class="reg-card__body">
+          <div class="flex-wrap" style="justify-content:space-between;gap:8px">
+            <span class="badge badge--orange">Authorized Reference · United States</span>
+            <span class="text-sm text-muted">Dec 2025</span>
+          </div>
+          <h3>U.S. Food and Drug Administration (FDA)</h3>
+          <p class="text-sm">PV Surveillance Suite (PV Signal, PV Reports, PV Analytics &amp; PV DataHub) — ~2M annual cases.</p>
+          <span class="link-arrow">View FDA reference scope {ICONS["arrow-right"]}</span>
+        </div>
+      </a>
+      <a class="reg-card" href="/regulatory-adoption/#ema">
+        <span class="reg-card__icon">{ICONS["shield"]}</span>
+        <div class="reg-card__body">
+          <div class="flex-wrap" style="justify-content:space-between;gap:8px">
+            <span class="badge badge--orange">Authorized Reference · Europe</span>
+            <span class="text-sm text-muted">Dec 2025 · Jul 2026</span>
+          </div>
+          <h3>European Medicines Agency (EMA)</h3>
+          <p class="text-sm">PV Signal &amp; PV Reports — 35M+ safety reports, expanded to 31 National Competent Authorities.</p>
+          <span class="link-arrow">View EMA reference scope {ICONS["arrow-right"]}</span>
+        </div>
+      </a>
+    </div>
+    <div class="trust-subhead mt-4">
+      <span class="trust-strip-label">Independent Certifications &amp; Compliance</span>
+    </div>
+    <div class="cert-highlight-grid mt-2">
+      {"".join(
+          f'<a class="cert-badge-card" href="/trust/">'
+          f'<div class="flex-wrap" style="justify-content:space-between;gap:8px">'
+          f'<span class="cert-badge-card__icon">{ICONS["shield"]}</span>'
+          f'<span class="badge badge--ok">Current</span>'
+          f'</div>'
+          f'<h3>{esc(c["name"])}</h3>'
+          f'<p class="text-sm">{esc(c["period"])}</p>'
+          f'<span class="text-sm text-muted">{esc(c["authority"])}</span>'
+          f'</a>'
+          for c in CERTIFICATIONS if c["status"] == "approved"
+      )}
     </div>
     <p class="text-sm text-muted mt-2">Regulatory references reflect authorized deployment scope only; no regulatory endorsement is implied.</p>
   </div>
