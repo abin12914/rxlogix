@@ -208,21 +208,26 @@
       <a class="btn btn--navy" href="/pvone-ai/">Explore PVOne.AI <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
     </div>
     <div class="mono-box"><strong>Synthetic Input (SYN-2026-01482 · PV Case Management):</strong> Hospital discharge note (synthetic): “58-year-old initiated Compound XR-40 on May 10; developed acute postural dizziness requiring overnight observation on May 12.”</div>
-<div class="ai-split mt-2">
-  <div class="ai-card ai-card--suggestion">
+<div class="ai-venn mt-3">
+  <div class="ai-circle ai-circle--suggestion">
     <span class="badge badge--orange">AI Suggestion · Not Final</span>
     <h3>Seriousness Criterion &amp; MedDRA PT</h3>
     <p style="color:var(--ink)"><strong>Serious — Hospitalization / Prolonged observation | PT: Orthostatic dizziness (code verified)</strong></p>
     <p class="text-sm"><strong>Confidence:</strong> 0.94 (High — source span highlighted)<br><strong>Model:</strong> PVOne.AI-CaseExtract v4.2.1<br><strong>Rationale:</strong> Sentence cites &#x27;overnight observation&#x27; linked chronologically 48h post-initiation.</p>
   </div>
-  <div class="ai-card ai-card--decision">
+  <div class="ai-venn__core" aria-label="Overlap: Verified and audited decision">
+    <span class="ai-venn__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+    <strong>Verified &amp; Audited</strong>
+    <span>21 CFR Part 11<br>Immutable trail</span>
+  </div>
+  <div class="ai-circle ai-circle--decision">
     <span class="badge badge--navy">Human Reviewer Decision · Final</span>
     <h3>Edited &amp; Approved — Dr. M. Chen, Safety Physician (synthetic)</h3>
     <p style="color:var(--ink)"><strong>Refined PT to &#x27;Dizziness postural&#x27; (MedDRA 28.0 exact match) and confirmed Seriousness = Yes (Hospitalization).</strong></p>
     <p class="text-sm"><strong>Recorded Outcome:</strong> Recorded in Case SYN-2026-01482 with immutable 21 CFR Part 11 audit stamp.<br><strong>Timestamp:</strong> 2026-05-13 14:22:08 UTC</p>
   </div>
 </div>
-<div class="mt-3"><a class="btn btn--outline" href="/pvone-ai/#ai-example">Inspect full decision trace on PVOne.AI <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+<div class="mt-3" style="text-align:center"><a class="btn btn--outline" href="/pvone-ai/#ai-example">Inspect full decision trace on PVOne.AI <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
   </div>
 </section>
 

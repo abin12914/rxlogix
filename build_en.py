@@ -47,21 +47,26 @@ def _ai_split_block(show_detail_link=True):
     dec = ex["reviewer_decision"]
     link = f'<a class="btn btn--outline" href="/pvone-ai/#ai-example">Inspect full decision trace on PVOne.AI {ICONS["arrow-right"]}</a>' if show_detail_link else ""
     return f'''<div class="mono-box"><strong>Synthetic Input ({esc(ex["case_ref"])} · {esc(ex["module_name"])}):</strong> {esc(ex["input_text"])}</div>
-<div class="ai-split mt-2">
-  <div class="ai-card ai-card--suggestion">
+<div class="ai-venn mt-3">
+  <div class="ai-circle ai-circle--suggestion">
     <span class="badge badge--orange">AI Suggestion · Not Final</span>
     <h3>{esc(sug["field"])}</h3>
     <p style="color:var(--ink)"><strong>{esc(sug["value"])}</strong></p>
     <p class="text-sm"><strong>Confidence:</strong> {esc(sug["confidence"])}<br><strong>Model:</strong> {esc(sug["model_version"])}<br><strong>Rationale:</strong> {esc(sug["rationale"])}</p>
   </div>
-  <div class="ai-card ai-card--decision">
+  <div class="ai-venn__core" aria-label="Overlap: Verified and audited decision">
+    <span class="ai-venn__icon">{ICONS["shield"]}</span>
+    <strong>Verified &amp; Audited</strong>
+    <span>21 CFR Part 11<br>Immutable trail</span>
+  </div>
+  <div class="ai-circle ai-circle--decision">
     <span class="badge badge--navy">Human Reviewer Decision · Final</span>
     <h3>{esc(dec["action"])} — {esc(dec["reviewer"])}</h3>
     <p style="color:var(--ink)"><strong>{esc(dec["correction"])}</strong></p>
     <p class="text-sm"><strong>Recorded Outcome:</strong> {esc(dec["final_outcome"])}<br><strong>Timestamp:</strong> {esc(dec["timestamp"])}</p>
   </div>
 </div>
-{f'<div class="mt-3">{link}</div>' if link else ''}'''
+{f'<div class="mt-3" style="text-align:center">{link}</div>' if link else ''}'''
 
 
 def build_en_pages():

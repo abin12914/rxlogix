@@ -1274,38 +1274,151 @@ html[lang="en"] .hero__inner h1 .hero-accent {
   display: block;
 }
 
-/* ── AI Suggestion vs Human Decision Split (HOM-06, PVO-01) ──────────────── */
-.ai-split {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  align-items: stretch;
+/* ── AI Suggestion ∩ Human Decision Venn Diagram (HOM-06, PVO-01) ─────────── */
+.ai-venn {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 12px;
 }
 
-@media (max-width: 768px) {
-  .ai-split {
-    grid-template-columns: 1fr;
-  }
-}
-
-.ai-card {
-  border-radius: var(--radius-lg);
-  padding: 26px;
-  border: 1.5px solid var(--border);
-  background: #fff;
+.ai-circle {
+  position: relative;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  justify-content: center;
+  gap: 10px;
+  width: 590px;
+  height: 590px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  box-shadow: var(--shadow-md);
+  transition: box-shadow 0.2s ease;
 }
 
-.ai-card--suggestion {
-  border-color: #f4b795;
-  background: linear-gradient(180deg, #fff8f4 0%, #fff 100%);
+.ai-circle h3 {
+  font-size: 1.08rem;
+  line-height: 1.24;
 }
 
-.ai-card--decision {
-  border-color: #93c5fd;
-  background: linear-gradient(180deg, #f3f7fc 0%, #fff 100%);
+.ai-circle p {
+  font-size: 0.9rem;
+  line-height: 1.48;
+}
+
+.ai-circle p.text-sm {
+  font-size: 0.81rem;
+  line-height: 1.5;
+}
+
+.ai-circle:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.ai-circle--suggestion {
+  z-index: 1;
+  margin-right: -75px;
+  padding: 64px 184px 64px 66px;
+  border: 2.5px solid rgba(242, 101, 34, 0.62);
+  background: rgba(242, 101, 34, 0.085);
+}
+
+.ai-circle--decision {
+  z-index: 1;
+  margin-left: -75px;
+  padding: 64px 66px 64px 184px;
+  border: 2.5px solid rgba(23, 46, 72, 0.56);
+  background: rgba(23, 46, 72, 0.075);
+}
+
+.ai-venn__core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+  width: 126px;
+  height: 126px;
+  padding: 12px 10px;
+  border-radius: 50%;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 3px;
+}
+
+.ai-venn__icon {
+  color: var(--orange-ink);
+  display: grid;
+  place-items: center;
+}
+
+.ai-venn__core strong {
+  font-size: 0.78rem;
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+.ai-venn__core span:last-child {
+  font-size: 0.67rem;
+  line-height: 1.22;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Laptop-narrow, Tablet & Mobile: clean overlapping vertical pills — zero clipping (DEL-06) */
+@media (max-width: 1119px) {
+  .ai-venn {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .ai-circle {
+    width: 100%;
+    max-width: 560px;
+    min-height: 0;
+    aspect-ratio: auto;
+    border-radius: 28px;
+    margin: 0;
+    padding: 28px 24px 48px;
+  }
+
+  .ai-circle--decision {
+    padding: 48px 24px 28px;
+    margin-top: -18px;
+  }
+
+  .ai-circle--suggestion {
+    margin-right: 0;
+    margin-bottom: -18px;
+  }
+
+  .ai-venn__core {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: auto;
+    min-height: 0;
+    border-radius: var(--radius-pill);
+    background: #ffffff;
+    border: 1.5px solid var(--border-strong);
+    box-shadow: var(--shadow-sm);
+    flex-direction: row;
+    gap: 8px;
+    padding: 10px 18px;
+    margin-block: -12px;
+  }
+
+  .ai-venn__core span:last-child {
+    display: none;
+  }
 }
 
 .badge {
