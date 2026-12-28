@@ -311,7 +311,7 @@ def build_en_pages():
         <div class="mt-2"><a class="btn btn--navy btn--sm" href="/case-studies/#{featured_cs["slug"]}">Read full case study {ICONS["arrow-right"]}</a></div>
       </div>
       <div>
-        <img src="/assets/images/ai-governance.jpg" alt="Medical safety reviewer validating structured regulatory outputs" width="960" height="540" loading="lazy" style="border-radius:var(--radius-lg);border:1px solid var(--border);box-shadow:var(--shadow-md)">
+        <img src="/assets/images/featured-case-results.jpg" alt="Minimalist 3D segmented pie chart with a highlighted orange segment beside a rising results bar panel, upward trend arrow, and verification checkmark shield on a white background" width="960" height="540" loading="lazy" style="border-radius:var(--radius-lg);border:1px solid var(--border);box-shadow:var(--shadow-md)">
       </div>
     </div>
   </div>
