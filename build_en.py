@@ -8,7 +8,7 @@ from data.domains import DOMAINS
 from data.pvone import HOMEPAGE_EXAMPLE, CROSS_PRODUCT_USE_CASES, AGENTS, GOVERNANCE_TRACE
 from data.interact import INTERACT_ITEMS, RELEASES
 from data.company import MILESTONES, LEADERS, OFFICES, JOBS, PARTNER_TIERS
-from templates.shell import esc, ICONS, render_page
+from templates.shell import esc, ICONS, render_page, metric_badge_html
 from templates.sections import render_module_example, render_storyboard_player
 
 
@@ -97,7 +97,7 @@ def build_en_pages():
     metrics = [c for c in active_claims() if c["id"] in ("CLM-001", "CLM-002", "CLM-003", "CLM-004")]
     metric_cards = "".join(
         f'<article class="metric-card">'
-        f'<div class="metric-value">{esc(c["value"])}</div>'
+        f'{metric_badge_html(c["id"], c["value"])}'
         f'<div class="metric-unit">{esc(c["unit"])}</div>'
         f'<div class="metric-label">{esc(c["label"])}</div>'
         f'<p class="metric-scope">{esc(c["scope"])}</p>'

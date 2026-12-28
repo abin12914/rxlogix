@@ -17,7 +17,7 @@ from data.pvone import HOMEPAGE_EXAMPLE, CROSS_PRODUCT_USE_CASES
 from data.interact import INTERACT_ITEMS
 from data.company import OFFICES
 from data.ja import JA
-from templates.shell import esc, ICONS, render_page
+from templates.shell import esc, ICONS, render_page, metric_badge_html
 from templates.sections import render_module_example
 from build_en import build_en_pages
 
@@ -61,7 +61,7 @@ def build_ja_pages(en_pages):
     )
     metrics = [c for c in active_claims() if c["id"] in ("CLM-001", "CLM-002", "CLM-003", "CLM-004")]
     m_cards = "".join(
-        f'<article class="metric-card"><div class="metric-value">{esc(c["value"])}</div><div class="metric-label">{esc(c["ja_label"])}</div><p class="metric-scope">{esc(c["ja_scope"])}</p><a class="link-arrow mt-1" href="/ja{esc(c["evidence_url"])}">根拠を確認 {ICONS["arrow-right"]}</a></article>'
+        f'<article class="metric-card">{metric_badge_html(c["id"], c["value"])}<div class="metric-label">{esc(c["ja_label"])}</div><p class="metric-scope">{esc(c["ja_scope"])}</p><a class="link-arrow mt-1" href="/ja{esc(c["evidence_url"])}">根拠を確認 {ICONS["arrow-right"]}</a></article>'
         for c in metrics
     )
     ja["/ja/"] = render_page(

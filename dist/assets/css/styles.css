@@ -1467,15 +1467,94 @@ html[lang="en"] .hero__inner h1 .hero-accent {
   color: var(--ink);
 }
 
-/* ── Metrics Strip (HOM-07) ──────────────────────────────────────────────── */
+/* ── Metrics Strip with Industry Shapes (HOM-07) ─────────────────────────── */
 .metric-card {
   background: #fff;
   border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 24px;
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.metric-card:hover {
+  border-color: #f4b795;
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.metric-shape {
+  position: relative;
+  width: 132px;
+  height: 118px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 6px;
+}
+
+.metric-shape__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.metric-shape .ms-outline {
+  fill: #fff;
+  stroke: var(--navy);
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  transition: stroke 0.18s ease;
+}
+
+.metric-shape .ms-fill {
+  fill: rgba(242, 101, 34, 0.16);
+  transition: fill 0.18s ease;
+}
+
+.metric-shape .ms-rim {
+  fill: var(--navy);
+}
+
+.metric-shape .ms-node {
+  fill: var(--orange);
+}
+
+.metric-card:hover .ms-outline {
+  stroke: var(--orange-ink);
+}
+
+.metric-card:hover .ms-fill {
+  fill: rgba(242, 101, 34, 0.24);
+}
+
+.metric-shape__val {
+  position: relative;
+  z-index: 2;
+  font-size: 1.55rem;
+  font-weight: 900;
+  color: var(--orange-ink);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.metric-shape--beaker .metric-shape__val {
+  padding-top: 34px;
+  font-size: 1.38rem;
+}
+
+.metric-shape--flask .metric-shape__val {
+  padding-top: 22px;
+  font-size: 1.48rem;
+}
+
+.metric-shape--shield .metric-shape__val {
+  padding-top: 0;
+  font-size: 1.8rem;
 }
 
 .metric-value {

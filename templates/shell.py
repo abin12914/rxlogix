@@ -45,6 +45,51 @@ ICONS = {
 }
 
 
+def metric_badge_html(claim_id, value):
+    """Render an approved metric value centered inside a crisp industry SVG shape."""
+    shapes = {
+        # Conical Erlenmeyer beaker (35M+ safety reports)
+        "CLM-001": (
+            "beaker",
+            '<svg class="metric-shape__svg" viewBox="0 0 132 118" aria-hidden="true">'
+            '<path class="ms-outline" d="M46,12 H86 V38 L120,100 Q124,110 112,110 H20 Q8,110 12,100 L46,38 Z"/>'
+            '<path class="ms-fill" d="M27,76 Q66,68 105,76 L118,100 Q121,108 112,108 H20 Q11,108 14,100 Z"/>'
+            '<rect class="ms-rim" x="41" y="7" width="50" height="7" rx="3.5"/>'
+            '</svg>',
+        ),
+        # Regulatory safety shield (31 National Competent Authorities)
+        "CLM-002": (
+            "shield",
+            '<svg class="metric-shape__svg" viewBox="0 0 132 118" aria-hidden="true">'
+            '<path class="ms-outline" d="M66,8 L114,26 V58 C114,88 91,104 66,112 C41,104 18,88 18,58 V26 Z"/>'
+            '<path class="ms-fill" d="M66,18 L104,32 V57 C104,81 85,95 66,102 C47,95 28,81 28,57 V32 Z"/>'
+            '</svg>',
+        ),
+        # Round-bottom lab flask (~2M annual FDA cases)
+        "CLM-003": (
+            "flask",
+            '<svg class="metric-shape__svg" viewBox="0 0 132 118" aria-hidden="true">'
+            '<rect class="ms-rim" x="47" y="7" width="38" height="7" rx="3.5"/>'
+            '<path class="ms-outline" d="M52,14 H80 V34 A42,42 0 1 1 52,34 Z"/>'
+            '<path class="ms-fill" d="M26,78 Q66,70 106,78 A40,40 0 0 1 26,78 Z"/>'
+            '</svg>',
+        ),
+        # Molecular hexagon (105+ global organizations)
+        "CLM-004": (
+            "hex",
+            '<svg class="metric-shape__svg" viewBox="0 0 132 118" aria-hidden="true">'
+            '<polygon class="ms-outline" points="38,14 94,14 122,59 94,104 38,104 10,59"/>'
+            '<polygon class="ms-fill" points="43,22 89,22 112,59 89,96 43,96 20,59"/>'
+            '<circle class="ms-node" cx="38" cy="14" r="4"/><circle class="ms-node" cx="94" cy="14" r="4"/>'
+            '<circle class="ms-node" cx="122" cy="59" r="4"/><circle class="ms-node" cx="94" cy="104" r="4"/>'
+            '<circle class="ms-node" cx="38" cy="104" r="4"/><circle class="ms-node" cx="10" cy="59" r="4"/>'
+            '</svg>',
+        ),
+    }
+    variant, svg = shapes.get(claim_id, ("hex", shapes["CLM-004"][1]))
+    return f'<div class="metric-shape metric-shape--{variant}">{svg}<span class="metric-shape__val">{esc(value)}</span></div>'
+
+
 def build_header(lang, current_path, alt_path):
     is_ja = lang == "ja"
     pfx = "/ja" if is_ja else ""
