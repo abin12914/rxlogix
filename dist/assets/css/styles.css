@@ -909,9 +909,28 @@ p {
 }
 
 .product-card {
+  position: relative;
+  z-index: 1;
   padding: 0;
   overflow: hidden;
   border-radius: var(--radius-lg);
+  transform-origin: center center;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, border-color 0.2s ease;
+}
+
+.product-card:focus-visible {
+  z-index: 2;
+  border-color: var(--orange-ink);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (hover: hover) {
+  .product-card:hover {
+    z-index: 2;
+    transform: translateY(-6px) scale(1.045);
+    border-color: #f4b795;
+    box-shadow: var(--shadow-lg);
+  }
 }
 
 .product-card__img-wrap {
@@ -928,8 +947,10 @@ p {
   transition: transform 0.35s ease;
 }
 
-.product-card:hover .product-card__img-wrap img {
-  transform: scale(1.035);
+@media (hover: hover) {
+  .product-card:hover .product-card__img-wrap img {
+    transform: scale(1.035);
+  }
 }
 
 .product-card__body {
@@ -1736,6 +1757,11 @@ dialog.modal::backdrop {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .product-card:hover,
+  .product-card:hover .product-card__img-wrap img {
+    transform: none !important;
   }
 }
 
