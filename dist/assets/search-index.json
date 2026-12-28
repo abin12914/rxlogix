@@ -1,0 +1,310 @@
+[
+  {
+    "title": "PV Case Management",
+    "url": "/platform/pv-case-management/",
+    "category": "Module",
+    "summary": "Process safety cases from intake to submission with built-in AI assistance.",
+    "keywords": "PVCM Manage cases case-management Automated multi-channel intake with duplicate detection MedDRA and WHODrug coding assistance with full audit trail Configurable E2B(R3) workflows for FDA, EMA, and PMDA Built-in follow-up tracking and medical reviewer sign-off"
+  },
+  {
+    "title": "PV Triage",
+    "url": "/platform/pv-triage/",
+    "category": "Module",
+    "summary": "Sort incoming reports immediately so critical cases never wait in line.",
+    "keywords": "PVT Prioritize intake case-management Automated seriousness and expectedness scoring Cross-source duplicate detection prior to case creation Role-based routing queues with SLA countdowns Full traceability for non-valid and out-of-scope reports"
+  },
+  {
+    "title": "PV Gateway",
+    "url": "/platform/pv-gateway/",
+    "category": "Module",
+    "summary": "Automate encrypted E2B submissions and acknowledgements with regulators and partners.",
+    "keywords": "PVG Exchange safety data case-management Certified AS2/AS3 secure encrypted transmission Automated E2B(R2)/E2B(R3) schema pre-validation Real-time ACK/NACK monitoring and retry handling Partner-by-partner trading certificate lifecycle tracking"
+  },
+  {
+    "title": "PV Portal",
+    "url": "/platform/pv-portal/",
+    "category": "Module",
+    "summary": "Gather missing follow-up facts securely from reporters without email chains.",
+    "keywords": "PVP Collect follow-ups case-management Guided follow-up questionnaires with targeted missing fields Mobile-friendly HCP, patient, and affiliate submission forms Multi-language portal views with encrypted upload links Direct bi-directional sync into PV Case Management"
+  },
+  {
+    "title": "PV Reports",
+    "url": "/platform/pv-reports/",
+    "category": "Module",
+    "summary": "Automate compliant aggregate and ad hoc safety reports in one workspace.",
+    "keywords": "PVR Prepare reports reporting Automated periodic templates (PSUR, PBRER, DSUR, PADER) Self-service ad hoc query builder with visual filters Case-level drill-down and reproducible snapshot locking Deployed by leading global health authorities and biopharma"
+  },
+  {
+    "title": "PV Central",
+    "url": "/platform/pv-central/",
+    "category": "Module",
+    "summary": "Spot SLA bottlenecks early with real-time oversight across teams and CROs.",
+    "keywords": "PVC Oversee compliance reporting Predictive SLA breach warnings across global markets Root-cause delay taxonomy for inspection readiness Affiliate and CRO performance benchmarking dashboards Automated escalation tasks with ownership tracking"
+  },
+  {
+    "title": "PV Quality",
+    "url": "/platform/pv-quality/",
+    "category": "Module",
+    "summary": "Trace every quality finding from detection to verified CAPA closure.",
+    "keywords": "PVQ Manage quality reporting Structured issue logging linked to source cases or reports Automated CAPA workflow with effectiveness checks Trend analysis for early detection of systemic errors Inspection-ready quality documentation and audit logs"
+  },
+  {
+    "title": "PV Publisher",
+    "url": "/platform/pv-publisher/",
+    "category": "Module",
+    "summary": "Connect live safety data tables directly to inspection-ready final reports.",
+    "keywords": "PVPub Author & publish reporting Dynamic binding between PV Reports tables and document sections Collaborative section authoring with inline medical review Automated PDF/bookmark generation for submission packages Full change history across every narrative revision"
+  },
+  {
+    "title": "PV Agreements",
+    "url": "/platform/pv-agreements/",
+    "category": "Module",
+    "summary": "Track every partner SDEA obligation, timeline, and reconciliation in one place.",
+    "keywords": "PVA Track partner duties reporting Structured clause repository with automated reminders Live reconciliation scheduling between licensing partners Obligation ownership mapped to internal roles and backup leads Seamless alignment with PV Gateway exchange clocks"
+  },
+  {
+    "title": "PV Signal",
+    "url": "/platform/pv-signal/",
+    "category": "Module",
+    "summary": "Surface real safety signals faster with explainable analytics and complete audit trails.",
+    "keywords": "PVS Detect signals signal Automated disproportionality scoring across FAERS, EVDAS, and internal data NLP-assisted literature and real-world data monitoring Collaborative signal validation, assessment, and disposition tracking Full regulatory-grade documentation for inspections"
+  },
+  {
+    "title": "PV Risk Manager",
+    "url": "/platform/pv-risk-manager/",
+    "category": "Module",
+    "summary": "Link every identified risk directly to mitigation actions and measured effectiveness.",
+    "keywords": "PVRM Mitigate risks signal Structured RMP & REMS measure library Action ownership with automated regulatory milestone alerts Effectiveness tracking tied to live safety indicators Direct escalation link from PV Signal assessments"
+  },
+  {
+    "title": "PV Analytics",
+    "url": "/platform/pv-analytics/",
+    "category": "Module",
+    "summary": "Turn harmonized safety data into clear visual comparisons without waiting on IT.",
+    "keywords": "PVA Analyze trends signal Interactive cohort comparison across regions, age, and dose Reproducible chart snapshots linking text summaries to data Combined safety, clinical, and real-world data exploration Role-based access controls protecting blinded studies"
+  },
+  {
+    "title": "PV Clinical",
+    "url": "/platform/pv-clinical/",
+    "category": "Module",
+    "summary": "Review blinded and unblinded trial safety events early alongside post-market context.",
+    "keywords": "PVClin Monitor trials signal Dedicated blinded/unblinded access governance DSMB & safety committee review packet assembly Automated SAE reconciliation against EDC data feeds Continuous transition from clinical trial to post-market signal"
+  },
+  {
+    "title": "PV DataHub",
+    "url": "/platform/pv-datahub/",
+    "category": "Module",
+    "summary": "Give reporting, signal, and AI one clean, reconciled source of truth.",
+    "keywords": "PVDH Unify safety data shared-data Pre-built connectors for safety DBs, EDC, FAERS, EVDAS, and literature Harmonized Common Safety Data Model with full lineage Versioned data snapshots guaranteeing reproducible audits Single foundation shared across all 13 functional modules"
+  },
+  {
+    "title": "Human Health",
+    "url": "/solutions/human-health/",
+    "category": "Domain",
+    "summary": "Manage prescription, biologic, vaccine, and OTC drug safety end to end.",
+    "keywords": "Rising global case volumes and tightening FDA/EMA/PMDA timelines strain manual safety teams."
+  },
+  {
+    "title": "Animal Health",
+    "url": "/solutions/animal-health/",
+    "category": "Domain",
+    "summary": "Adapt safety intake and VedDRA coding for veterinary species workflows.",
+    "keywords": "Standard human safety tools fail to capture species, breed, herd exposure, and VedDRA terms cleanly."
+  },
+  {
+    "title": "Medical Devices",
+    "url": "/solutions/medical-devices/",
+    "category": "Domain",
+    "summary": "Triage device malfunctions, complaints, and MDR/FDA vigilance incidents rapidly.",
+    "keywords": "Separating routine hardware issues from reportable patient-harm incidents creates severe compliance risk."
+  },
+  {
+    "title": "Cosmetovigilance",
+    "url": "/solutions/cosmetovigilance/",
+    "category": "Domain",
+    "summary": "Detect formulation skin reaction trends across high-volume consumer markets.",
+    "keywords": "High-volume, low-detail consumer comments hide emerging ingredient sensitivity clusters across regions."
+  },
+  {
+    "title": "Product Safety & Complaints",
+    "url": "/solutions/product-safety-complaints/",
+    "category": "Domain",
+    "summary": "Connect quality complaints directly to safety assessment and CAPA resolution.",
+    "keywords": "Siloes between Quality and Safety delay linking packaging or stability defects to patient risk."
+  },
+  {
+    "title": "Medical Affairs",
+    "url": "/solutions/medical-affairs/",
+    "category": "Domain",
+    "summary": "Answer complex scientific benefit-risk questions using harmonized safety analytics.",
+    "keywords": "Medical directors wait weeks for manual exports to verify subgroup safety profiles before congresses."
+  },
+  {
+    "title": "Medical Inquiries",
+    "url": "/solutions/medical-inquiries/",
+    "category": "Domain",
+    "summary": "Resolve requests for information while capturing hidden adverse events seamlessly.",
+    "keywords": "Embedded safety events inside routine HCP questions get missed or entered twice across disconnected tools."
+  },
+  {
+    "title": "Medication Errors",
+    "url": "/solutions/medication-errors/",
+    "category": "Domain",
+    "summary": "Track dosing discrepancies, root causes, and aggregate trends for patient safety.",
+    "keywords": "Dosing confusion patterns span packaging, labeling, and prescribing habits that isolated case views miss."
+  },
+  {
+    "title": "PVOne.AI",
+    "url": "/pvone-ai/",
+    "category": "AI Layer",
+    "summary": "Fourth-generation Agentic AI layer across all three core products.",
+    "keywords": "ai agents governance explainable"
+  },
+  {
+    "title": "PVOne.AI Agents Directory",
+    "url": "/pvone-ai/agents/",
+    "category": "AI Layer",
+    "summary": "Workflow-filterable AI agent catalog with review points.",
+    "keywords": "agents copilot triage narrative"
+  },
+  {
+    "title": "Trust Center",
+    "url": "/trust/",
+    "category": "Value & Trust",
+    "summary": "SOC 2 Type II, ISO/IEC 27001, EU–US DPF, GxP validation.",
+    "keywords": "security soc2 iso validation"
+  },
+  {
+    "title": "Ownership Costs & Calculator",
+    "url": "/ownership-costs/",
+    "category": "Value & Trust",
+    "summary": "Compare 3- or 5-year Build vs SaaS total ownership costs.",
+    "keywords": "tco calculator build buy cost"
+  },
+  {
+    "title": "ROI Business Case",
+    "url": "/roi/",
+    "category": "Value & Trust",
+    "summary": "Auditable ROI calculation framework and synthetic example.",
+    "keywords": "roi business value return"
+  },
+  {
+    "title": "U.S. FDA Modernizes Large-Scale Safety Surveillance",
+    "url": "/case-studies/#fda-surveillance",
+    "category": "Case Study",
+    "summary": "Replaced legacy safety analytics with PV Signal, PV Reports, PV Analytics, and PV DataHub processing ~2M annual cases.",
+    "keywords": "Regulatory Modernization pv-signal"
+  },
+  {
+    "title": "EMA Onboards 31 National Competent Authorities",
+    "url": "/case-studies/#ema-nca-expansion",
+    "category": "Case Study",
+    "summary": "Unified European safety surveillance covering 35M+ reports across PV Signal and PV Reports.",
+    "keywords": "Global Surveillance pv-reports"
+  },
+  {
+    "title": "Top Global Pharma Consolidates Fragmented Safety Reporting",
+    "url": "/case-studies/#global-generics-consolidation",
+    "category": "Case Study",
+    "summary": "Anonymous enterprise customer retired three legacy reporting tools in favor of one validated PV Reports workspace.",
+    "keywords": "Platform Consolidation pv-reports"
+  },
+  {
+    "title": "Modern Signal Detection with Explainable AI",
+    "url": "/webinars/#signal-detection-webinar-replay",
+    "category": "Webinar",
+    "summary": "Watch how safety teams combine automated disproportionality alerts with human-in-the-loop review in PV Signal.",
+    "keywords": "Signal Detection pv-signal"
+  },
+  {
+    "title": "Build vs. Buy: Operating Cost Truths for Aggregate Reporting",
+    "url": "/webinars/#aggregate-reporting-automation-webinar",
+    "category": "Webinar",
+    "summary": "Upcoming live session unpacking total cost of ownership, validation overhead, and AI governance across 5 years.",
+    "keywords": "Business Value & TCO pv-reports"
+  },
+  {
+    "title": "RxLogix PV Innovation Conference Japan 2027",
+    "url": "/events/#pv-innovation-conference-japan-2027",
+    "category": "Event",
+    "summary": "Full-day executive forum on PMDA alignment, bilingual safety workflows, and agentic AI governance.",
+    "keywords": "Japan & PMDA pv-case-management"
+  },
+  {
+    "title": "DIA Global Annual Meeting 2027 — Booth Showcase",
+    "url": "/events/#dia-global-annual-meeting-2027",
+    "category": "Event",
+    "summary": "Book a 1-on-1 live demonstration of PVOne.AI and the unified 14-module RxLogix platform.",
+    "keywords": "Industry Conference pv-reports"
+  },
+  {
+    "title": "DIA Japan Annual Meeting 2026 (Archive)",
+    "url": "/events/#dia-japan-annual-meeting-2026",
+    "category": "Event",
+    "summary": "Completed exhibition featuring live Japanese-language PV Signal and PV DataHub demonstrations.",
+    "keywords": "Japan & PMDA pv-signal"
+  },
+  {
+    "title": "Designing Inspectable Agentic AI for Drug Safety",
+    "url": "/podcasts/#podcast-agentic-ai-governance",
+    "category": "Podcast",
+    "summary": "Why explainability, human sign-off, and versioned audit trails determine whether AI survives regulatory inspection.",
+    "keywords": "AI Governance pv-case-management"
+  },
+  {
+    "title": "Ending Duplicate ETL with a Common Safety Data Model",
+    "url": "/podcasts/#podcast-unified-safety-data",
+    "category": "Podcast",
+    "summary": "How PV DataHub keeps reporting counts and signal assessments reconciled across global affiliates.",
+    "keywords": "Data Architecture pv-datahub"
+  },
+  {
+    "title": "Why Unifying Case, Report, and Signal Beats Point Solutions",
+    "url": "/insights/#why-ten-second-clarity-matters-in-pv",
+    "category": "Insight",
+    "summary": "Reducing duplicate maintenance, manual reconciliations, and audit preparation costs across the drug lifecycle.",
+    "keywords": "Platform Strategy pv-datahub"
+  },
+  {
+    "title": "Early Cluster Detection in High-Volume Cosmetovigilance",
+    "url": "/insights/#cosmetovigilance-trend-monitoring",
+    "category": "Insight",
+    "summary": "Separating isolated skin sensitivities from true formulation trends before retail recalls escalate.",
+    "keywords": "Cosmetovigilance pv-signal"
+  },
+  {
+    "title": "RxLogix Unified Safety Platform Executive Brief (2026)",
+    "url": "/publications/#rxlogix-unified-platform-brief-2026",
+    "category": "Publication",
+    "summary": "Architecture overview covering the 3 core products, 14 connected modules, 8 domains, and PVOne.AI governance.",
+    "keywords": "Architecture pv-datahub"
+  },
+  {
+    "title": "PVOne.AI Governance & Human-in-the-Loop Validation Guide",
+    "url": "/publications/#pvone-ai-governance-framework",
+    "category": "Publication",
+    "summary": "Practical blueprint for audit trails, model versioning, confidence scoring, and 21 CFR Part 11 alignment.",
+    "keywords": "AI Governance pv-case-management"
+  },
+  {
+    "title": "RxLogix Expands EMA Safety Platform to 31 National Competent Authorities",
+    "url": "/news/#ema-31-authorities-milestone-2026",
+    "category": "News",
+    "summary": "Following December 2025 go-live, the European Medicines Agency onboarded 31 member-state authorities on PV Signal and PV Reports.",
+    "keywords": "Company News pv-signal"
+  },
+  {
+    "title": "RxLogix Launches PVOne.AI Fourth-Generation Agentic AI Layer",
+    "url": "/news/#pvone-ai-launch-2026",
+    "category": "News",
+    "summary": "Domain-trained, explainable AI agents unify intake triage, aggregate authoring, and signal evidence synthesis with full human review.",
+    "keywords": "Product Launch pv-case-management"
+  },
+  {
+    "title": "U.S. FDA Achieves Patient Safety Automation Milestone with RxLogix",
+    "url": "/news/#fda-surveillance-milestone-2025",
+    "category": "News",
+    "summary": "Comprehensive PV Surveillance Suite deployed to support ~2M annual cases and automated weekly safety surveillance alerts.",
+    "keywords": "Regulatory Milestone pv-reports"
+  }
+]

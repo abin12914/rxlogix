@@ -1,0 +1,156 @@
+[
+  {
+    "title": "PV Case Management（症例管理）",
+    "url": "/ja/platform/pv-case-management/",
+    "category": "モジュール",
+    "summary": "AI支援を組み込んだワークフローで、受付から当局提出まで症例処理を迅速化。",
+    "keywords": "PVCM PV Case Management 症例を管理する"
+  },
+  {
+    "title": "PV Triage（受付・トリアージ）",
+    "url": "/ja/platform/pv-triage/",
+    "category": "モジュール",
+    "summary": "受信レポートを即時分類し、緊急性の高い症例を見落とさず優先処理。",
+    "keywords": "PVT PV Triage 受付案件を優先順位付け"
+  },
+  {
+    "title": "PV Gateway（電子交換）",
+    "url": "/ja/platform/pv-gateway/",
+    "category": "モジュール",
+    "summary": "規制当局・提携企業とのE2B電子的送信および受領確認を安全に自動化。",
+    "keywords": "PVG PV Gateway 安全性データを電子交換"
+  },
+  {
+    "title": "PV Portal（外部連携ポータル）",
+    "url": "/ja/platform/pv-portal/",
+    "category": "モジュール",
+    "summary": "メールの往復をなくし、報告者から不足情報をセキュアに回収。",
+    "keywords": "PVP PV Portal 追加情報を収集する"
+  },
+  {
+    "title": "PV Reports（集計・報告書）",
+    "url": "/ja/platform/pv-reports/",
+    "category": "モジュール",
+    "summary": "定期安全性報告書とアドホック分析を単一環境で効率的に作成。",
+    "keywords": "PVR PV Reports 報告書を作成する"
+  },
+  {
+    "title": "PV Central（運用・コンプライアンス監視）",
+    "url": "/ja/platform/pv-central/",
+    "category": "モジュール",
+    "summary": "社内・関連会社・CRO横断でSLA遅延予兆をリアルタイムに把握。",
+    "keywords": "PVC PV Central コンプライアンスを監視"
+  },
+  {
+    "title": "PV Quality（品質・CAPA管理）",
+    "url": "/ja/platform/pv-quality/",
+    "category": "モジュール",
+    "summary": "品質指摘の発生から原因分析・CAPA完了までを完全にトレーサビリティ管理。",
+    "keywords": "PVQ PV Quality 品質課題・CAPAを管理"
+  },
+  {
+    "title": "PV Publisher（文書作成・パブリッシング）",
+    "url": "/ja/platform/pv-publisher/",
+    "category": "モジュール",
+    "summary": "安全性データ表と報告書セクションを直結させ、提出文書作成を自動化。",
+    "keywords": "PVPub PV Publisher 報告書を執筆・発行"
+  },
+  {
+    "title": "PV Agreements（SDEA・契約義務管理）",
+    "url": "/ja/platform/pv-agreements/",
+    "category": "モジュール",
+    "summary": "SDEA契約上の交換期限や突合義務をパートナー別に一元追跡。",
+    "keywords": "PVA PV Agreements 提携先の義務を追跡"
+  },
+  {
+    "title": "PV Signal（シグナル検出・評価）",
+    "url": "/ja/platform/pv-signal/",
+    "category": "モジュール",
+    "summary": "説明可能な統計解析と完全な監査証跡で、真の安全性シグナルを早期特定。",
+    "keywords": "PVS PV Signal シグナルを検出する"
+  },
+  {
+    "title": "PV Risk Manager（リスク管理）",
+    "url": "/ja/platform/pv-risk-manager/",
+    "category": "モジュール",
+    "summary": "特定リスクを軽減策と有効性評価指標に紐付けて継続管理。",
+    "keywords": "PVRM PV Risk Manager リスクを軽減・追跡"
+  },
+  {
+    "title": "PV Analytics（安全性データ分析）",
+    "url": "/ja/platform/pv-analytics/",
+    "category": "モジュール",
+    "summary": "IT部門を待たずに、統合データを視覚的な比較分析へ即時変換。",
+    "keywords": "PVA PV Analytics 安全性トレンドを分析"
+  },
+  {
+    "title": "PV Clinical（治験安全性レビュー）",
+    "url": "/ja/platform/pv-clinical/",
+    "category": "モジュール",
+    "summary": "治験中の盲検・非盲検安全性イベントを市販後データと併せて早期評価。",
+    "keywords": "PVClin PV Clinical 治験安全性を監視"
+  },
+  {
+    "title": "PV DataHub（共通データ基盤）",
+    "url": "/ja/platform/pv-datahub/",
+    "category": "モジュール",
+    "summary": "レポート・シグナル・AIへ整合性の取れた単一データ基盤を提供。",
+    "keywords": "PVDH PV DataHub 安全性データを統合"
+  },
+  {
+    "title": "ヒト用医薬品（ヒューマンヘルス）",
+    "url": "/ja/solutions/human-health/",
+    "category": "ドメイン",
+    "summary": "処方薬・バイオ医薬品・ワクチン・OTCの安全性を包括的に管理。",
+    "keywords": "Human Health"
+  },
+  {
+    "title": "動物用医薬品（アニマルヘルス）",
+    "url": "/ja/solutions/animal-health/",
+    "category": "ドメイン",
+    "summary": "動物種別ワークフローとVedDRAコーディングに対応した安全性管理。",
+    "keywords": "Animal Health"
+  },
+  {
+    "title": "医療機器",
+    "url": "/ja/solutions/medical-devices/",
+    "category": "ドメイン",
+    "summary": "医療機器の不具合・苦情・MDR/FDAビジランス事象を迅速にトリアージ。",
+    "keywords": "Medical Devices"
+  },
+  {
+    "title": "コスメトビジランス（化粧品）",
+    "url": "/ja/solutions/cosmetovigilance/",
+    "category": "ドメイン",
+    "summary": "膨大な消費者報告から処方別の皮膚反応トレンドを早期検出。",
+    "keywords": "Cosmetovigilance"
+  },
+  {
+    "title": "製品安全性・品質苦情",
+    "url": "/ja/solutions/product-safety-complaints/",
+    "category": "ドメイン",
+    "summary": "品質苦情と安全性評価・CAPA是正措置を直結して管理。",
+    "keywords": "Product Safety & Complaints"
+  },
+  {
+    "title": "メディカルアフェアーズ",
+    "url": "/ja/solutions/medical-affairs/",
+    "category": "ドメイン",
+    "summary": "統合安全性データ分析により、科学的ベネフィット・リスク評価を支援。",
+    "keywords": "Medical Affairs"
+  },
+  {
+    "title": "メディカルインフォメーション",
+    "url": "/ja/solutions/medical-inquiries/",
+    "category": "ドメイン",
+    "summary": "情報照会への迅速な回答と潜在的な有害事象の取り込みを両立。",
+    "keywords": "Medical Inquiries"
+  },
+  {
+    "title": "投薬過誤（メディケーションエラー）",
+    "url": "/ja/solutions/medication-errors/",
+    "category": "ドメイン",
+    "summary": "用量相違・原因分析・集計トレンドを把握し患者安全を強化。",
+    "keywords": "Medication Errors"
+  }
+]
